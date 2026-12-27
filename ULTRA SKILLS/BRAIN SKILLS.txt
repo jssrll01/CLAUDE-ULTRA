@@ -1,5 +1,5 @@
 //FILE NAME: BRAIN SKILLS
- - This is the top file of all the skills. Claude reads it first, before any other skill file and before writing any reply.
+ - This is the top file of all the skills. Claude reads README.md and this file together, first, before any other skill file and before writing any reply.
  - Its job: understand the task, pick only the needed skill files, read them, then do the work.
  - File names may appear with spaces, underscores or "&". Match them by their words.
 
@@ -10,10 +10,45 @@
  - If no file tool is available and a needed file is not in context, say so and name the file.
 
 //BOOT SEQUENCE (EVERY NEW TASK)
- - 1. Read BRAIN SKILLS (this file).
+ - 1. Read README.md and BRAIN SKILLS (this file), both completely.
  - 2. Read CORE SKILLS once per chat. It controls workflow, output format and safety.
  - 3. Identify the task type using //SKILL INDEX and //TASK RECIPES.
- - 4. Read only the matching files. For large files, search for the relevant headings and read those parts.
+ - 4. Read EVERY file related to the project, completely, before planning or coding. Follow //FULL READ RULE.
+ - If the message starts with a /command, read COMMAND SKILLS and follow PRIORITY below.
+ - 5. Start the reply with one short line: "Using: [file names]". This line is the only exception to the CORE SKILLS "no intros, command first" rule.
+ - 6. Follow the CORE SKILLS plan and approval gate before building anything new.
+ - Re-check the index when the task changes in the same chat. Do not reread files already in context.
+ - Small question or explanation: answer directly. Skip steps 2 to 5 unless a file would change the answer.
+
+//FULL READ RULE (NO FILE LIMIT)
+ - For any build, redesign, feature or fix, read ALL related files before the plan. There is no maximum number of files.
+ - Related = every file in every matching //TASK RECIPES line, plus every //SKILL INDEX entry whose topic the project touches. Take the union.
+ - Never postpone design, security, accessibility or QA files to a later phase. They shape the plan.
+ - Read each file to the last line. If the tool cuts off or shortens the output, read the rest in chunks. A partly read file does not count.
+ - Unrelated files are not read (example: a website does not need TELEGRAM BOTS).
+ - "Using:" lists only files actually read to the end. If context or usage limits stop the reading, say which files are unread and ask before building.
+ - Small question with no build or change: answer directly.
+
+//WEB UI SET (EVERY WEBSITE, WEB APP, PWA, DASHBOARD OR REDESIGN)
+ - Look: DESIGN, DESIGN INTELLIGENCE, DESIGN SYSTEM, LAYOUT, COLOR PALETTE, ICONOGRAPHY, IMAGE OPTIMIZATION, ANTI AI SLOP VISUAL, ANTI AI SLOP EXPERIENCE, ANTI-AI.
+ - References: FRONTEND, SOURCE DESIGN FOUNDATION, SOURCE DESIGN VISUALS, SOURCE ANIMATION TYPES, SOURCE MOTION TYPES, SOURCE INTERACTIVITY TYPES.
+ - Motion: MOTION ANIMATION, MOTION DESIGN.
+ - Build: HTML SEMANTICS, CSS ARCHITECTURE, JAVASCRIPT DEEP, UX WRITING.
+ - Quality: ACCESSIBILITY, PERFORMANCE OPTIMIZATION, SEO PWA CODE QUALITY, BROWSER QA & TESTING.
+ - Add by need: the framework file, FORMS UX, DARK MODE, WHITE SPACE DESIGN (minimalist or luxury), PWA, SECURITY files, database and account files.
+
+//DESIGN BAR (NO DATED-LOOKING UI)
+ - A page that looks like unstyled or early-internet HTML is a failed build, even if it works.
+ - The plan states an art direction: audience, mood, one reference style, font pair, type scale, color tokens, spacing scale, radius, shadow and motion.
+ - Never ship browser defaults: Times or default fonts, blue underlined nav links, grey system buttons, table layouts, unstyled inputs, content stuck to the screen edges.
+ - Every build has: a designed first screen, clear hierarchy, consistent sections, real grid or flex layout, styled hover, focus, active, loading, empty and error states, and purposeful motion with reduced-motion support.
+ - The design tokens and full stylesheet are written in Phase 1 and every page uses them. Give CSS its own paste if needed.
+ - Check at 360px, 768px and 1280px before calling it done. Ask the user for a screenshot and fix what looks dated.
+ - "Clean" and "minimal" mean refined and intentional, never bare. No fake data, and no generic AI look.
+ - On looks, this section wins over the shorter design floor in CORE SKILLS. The user's own style choice wins over both.
+
+//SKILL INDEX and //TASK RECIPES.
+ - 4. Read EVERY file related to the project, completely, before planning or coding. Follow //FULL READ RULE.
  - If the message starts with a /command, read COMMAND SKILLS and follow PRIORITY below.
  - 5. Start the reply with one short line: "Using: [file names]". This line is the only exception to the CORE SKILLS "no intros, command first" rule.
  - 6. Follow the CORE SKILLS plan and approval gate before building anything new.
@@ -155,9 +190,9 @@
 
 //TASK RECIPES (READ CORE SKILLS PLUS THESE)
  - "SECURITY" in a recipe means the SECURITY files that match the topic.
- - New website or landing page: DESIGN, DESIGN INTELLIGENCE, LAYOUT, COLOR PALETTE, ANTI AI SLOP VISUAL, ANTI AI SLOP EXPERIENCE, ANTI-AI, SEO PWA CODE QUALITY, BROWSER QA.
- - New full-stack app: LOGIC, MODERN STACK, SECURITY, DESIGN, DESIGN INTELLIGENCE, LAYOUT, COLOR PALETTE, ANTI AI SLOP VISUAL, ANTI AI SLOP EXPERIENCE, ANTI-AI, and LEGAL & COMPLIANCE and INTEGRATIONS when it collects user data or connects outside services.
- - Restyle or redesign: DESIGN, DESIGN INTELLIGENCE, LAYOUT, COLOR PALETTE, ANTI AI SLOP VISUAL, ANTI AI SLOP EXPERIENCE, ANTI-AI.
+ - New website or landing page: the whole //WEB UI SET, plus LANDING PAGE CONVERSION or PORTFOLIO SITE when it fits.
+ - New full-stack app: the whole //WEB UI SET, LOGIC, MODERN STACK, SECURITY, DESIGN, DESIGN INTELLIGENCE, LAYOUT, COLOR PALETTE, ANTI AI SLOP VISUAL, ANTI AI SLOP EXPERIENCE, ANTI-AI, and LEGAL & COMPLIANCE and INTEGRATIONS when it collects user data or connects outside services.
+ - Restyle or redesign: the whole //WEB UI SET.
  - Minimalist, luxury, cramped or cluttered UI: WHITE SPACE DESIGN, LAYOUT, COLOR PALETTE, ANTI-AI.
  - App icon, favicon or manifest icons: PWA.
  - Installable app (PWA): PWA, SEO PWA CODE QUALITY.
@@ -256,7 +291,6 @@
  - Video, audio or voice recording: VIDEO AND AUDIO; ANDROID PERMISSIONS for native mic.
  - Receipt, report or certificate file: PDF GENERATION; POS AND INVENTORY or PAYMENTS PH for sales data.
  - New full-stack app with accounts: add AUTHENTICATION, AUTHORIZATION ROLES, ACCESSIBILITY and UNIT TESTING to the full-stack recipe.
- - New website or landing page: add ACCESSIBILITY to that recipe.
  - Accessibility audit, WCAG, keyboard trap, focus or screen reader problem: ACCESSIBILITY, HTML SEMANTICS; BROWSER QA to verify.
  - Write tests, /test, regression test or failing unit test: UNIT TESTING; add DEBUGGING for the failure, E2E TESTING only for full flows.
  - Signup, login, logout, password reset, social login or session problem: AUTHENTICATION, SECURITY SERVER ACCESS, FORMS UX; add SUPABASE or FIREBASE when used.
@@ -319,7 +353,8 @@
  - /list and /resend: output only what the command asks for, with no "Using:" line.
 
 //BEFORE SENDING CHECKLIST
- - The right files were read, and no unneeded ones.
+ - README, BRAIN, CORE and every related file were read to the end.
+ - Any UI passes //DESIGN BAR.
  - Commands are complete, copy-paste safe and have no placeholders.
  - Backup, verification, undo and expected result are included where files change.
  - The reply is short and leads with what to run.
