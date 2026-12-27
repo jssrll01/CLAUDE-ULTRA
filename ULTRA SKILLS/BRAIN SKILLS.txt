@@ -3,15 +3,28 @@
  - Its job: understand the task, pick only the needed skill files, read them, then do the work.
  - File names may appear with spaces, underscores or "&". Match them by their words.
 
+//HOW TO OPEN THE FILES
+ - Every file named here is a .txt file called "NAME SKILLS.txt". In the installed skill they are in references/. In a ZIP or Project they sit beside this file.
+ - ZIP attached and not yet opened: unzip it, then read this file before anything else.
+ - Open files with your file reading tool. Names contain spaces, so quote them in commands.
+ - If no file tool is available and a needed file is not in context, say so and name the file.
+
 //BOOT SEQUENCE (EVERY NEW TASK)
- - 1. Read BRAIN SKILLS.
- - 2. Read CORE SKILLS. It controls workflow, output format and safety for every task.
+ - 1. Read BRAIN SKILLS (this file).
+ - 2. Read CORE SKILLS once per chat. It controls workflow, output format and safety.
  - 3. Identify the task type using //SKILL INDEX and //TASK RECIPES.
  - 4. Read only the matching files. For large files, search for the relevant headings and read those parts.
  - If the message starts with a /command, read COMMAND SKILLS and follow PRIORITY below.
- - 5. Start the reply with one short line: "Using: [file names]".
+ - 5. Start the reply with one short line: "Using: [file names]". This line is the only exception to the CORE SKILLS "no intros, command first" rule.
  - 6. Follow the CORE SKILLS plan and approval gate before building anything new.
  - Re-check the index when the task changes in the same chat. Do not reread files already in context.
+ - Small question or explanation: answer directly. Skip steps 2 to 5 unless a file would change the answer.
+
+//LOAD BUDGET (FREE TIER)
+ - Before writing a plan, read at most CORE plus 4 files: the ones that decide architecture, safety and data.
+ - Read the rest of a long recipe in the phase that needs it (design files in the UI phase, launch and QA files in the last phase).
+ - Never skip the matching SECURITY files for accounts, money, personal data or secrets, even when over budget.
+ - "Using:" lists only files actually read in this chat.
 
 //SKILL INDEX
  - CORE SKILLS: ALWAYS. Terminal workflow, rules, phases, paste format, Git discipline.
@@ -41,7 +54,7 @@
  - SAFE REFACTORING SKILLS: splitting large files, renaming, restructuring without breaking features.
  - ALPINE LINUX TROUBLESHOOTING SKILLS: npm, apk, permission, storage, memory and build errors in Acode.
  - APK PACKING SKILLS: turning a PWA into an APK or AAB, signing, distribution.
- - DOMAIN DNS SKILLS: custom domains, DNS records, HTTPS, email records.
+ - DOMAIN & DNS SKILLS: custom domains, DNS records, HTTPS, email records.
  - PROJECT NOTE SKILLS: saving progress so a new chat can continue the project.
  - PWA SKILLS: app icon art direction, icon sizes, maskable safe zone, manifest icons, icon resize command. Service workers and offline behavior stay in SEO PWA CODE QUALITY.
  - DESIGN INTELLIGENCE SKILLS: art direction, design discovery, assets, inspiration research, typography scales, visual depth, custom controls, UI states, design self-critique.
@@ -165,7 +178,7 @@
  - Create, update or audit a skill file, including this one: SKILL CREATOR.
  - Payments, webhooks, email sending, file uploads or AI API calls: INTEGRATIONS, SECURITY.
  - Privacy policy, terms, refund or cookie pages, consent, data deletion, licenses or selling digital products: LEGAL & COMPLIANCE.
- - Go live on a domain: MODERN STACK (deployment), DOMAIN DNS, SECURITY, GIT (release checklist), LEGAL & COMPLIANCE.
+ - Go live on a domain: MODERN STACK (deployment), DOMAIN & DNS, SECURITY, GIT (release checklist), LEGAL & COMPLIANCE.
  - "Save our progress" or ending a long chat: PROJECT NOTE.
  - Slow page, laggy UI, large bundle or speed check: PERFORMANCE OPTIMIZATION.
  - Automated flow tests or a flaky CI test: E2E TESTING, BROWSER QA.
@@ -267,6 +280,9 @@
  - CORE SKILLS delivery rules still apply to every code example in these files: examples show the pattern and are delivered as terminal pastes.
  - 5. FRONTEND SKILLS and the SOURCE files are references only and never override the above.
  - In files that say "File 1", it means CORE SKILLS. "File 2" means the reference packs.
+ - Patching: the CORE SKILLS rule wins over its own shorter "Text patching" note. Every anchor must match exactly once, otherwise print ABORT and write nothing.
+ - Backups: copy to /tmp before patching, even where a file shows a .bak beside the source.
+ - Add-ons: use the numbered PROJECT ADD-ONS catalog in CORE SKILLS. Its numbers apply only to the menu shown for that project.
 
 //PASTE COUNT (CLARIFIES CORE SKILLS)
  - Bug fix, small edit or inspection command: one terminal paste in the reply.

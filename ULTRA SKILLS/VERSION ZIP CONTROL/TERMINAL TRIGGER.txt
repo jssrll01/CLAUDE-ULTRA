@@ -16,4 +16,5 @@
 //PUSH
  git add -A && git commit -m "Update ULTRA SKILLS" && git push
 
-//
+//SLOW INTERNET PUSH
+ git config http.lowSpeedLimit 0 && git config http.lowSpeedTime 999999 && git config http.version HTTP/1.1 && until git push; do echo "Retrying..."; sleep 3; done

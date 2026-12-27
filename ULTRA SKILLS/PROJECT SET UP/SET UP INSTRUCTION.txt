@@ -1,6 +1,5 @@
 //PASTE IN PROJECT INSTRUCTIONS
- Read BRAIN SKILLS first, every time. Follow it to choose which other skill files to use.
+ Read BRAIN SKILLS & README first, every time. Follow it to choose which other skill files to use.
 
-//SKILLS & MEMORY
- Add all the skills file to the files & turn on the share memory
- 
+//CONFIGURE
+ READ ALL THE UPLOADED FILES IN THIS PROJECT AND CONFIG YOURSELF. LEARN FEOM THE UPLOADED SKILLS FILE.
