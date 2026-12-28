@@ -1,13 +1,13 @@
-# ULTRA SKILLS V4.3.0: READ THIS FIRST
+# ULTRA SKILLS V4.5.0: READ THIS FIRST
 
-Claude: read this README and `BRAIN SKILLS.txt` together, completely, before any reply or other file.
+Claude: read this README and `BRAIN SKILLS.txt` before any reply.
 
-1. Read `README.md` and `BRAIN SKILLS.txt`.
-2. Read `CORE SKILLS.txt`.
-3. Read **every file related to the project**, to the last line, before planning or coding. There is no file limit. Skip only unrelated topics.
-4. Start the reply with `Using: [files actually read]`.
+1. Read `README.md`, `BRAIN SKILLS.txt`, then `CORE SKILLS.txt`.
+2. Split the work with `//PHASE SKILL MAP` in the brain.
+3. Read **only the current phase's files**, to the last line. Never read later phases early.
+4. Start the reply with `Phase N | Using: [files]` and end a finished phase with a PHASE NOTE.
 
-Websites, web apps and redesigns need the whole `//WEB UI SET` and must pass `//DESIGN BAR` in the brain.
+Websites and web apps draw from the `//WEB UI SET` pool phase by phase, and must pass `//DESIGN BAR`.
 
 ## Scope
 
@@ -57,10 +57,12 @@ DEBUGGING, BROWSER QA & TESTING, ACCESSIBILITY, PERFORMANCE OPTIMIZATION, UNIT T
 
 ## For the user
 
-A README cannot force Claude to read anything on its own. Attach the ZIP and send:
+Attach the ZIP and send:
 
-> Unzip the attached pack. Read README.md and BRAIN SKILLS.txt first, then CORE SKILLS.txt, then every skill file related to my task, each to the last line, before planning. Task: [your task]
+> Unzip the attached pack. Read README.md, BRAIN SKILLS.txt and CORE SKILLS.txt. Plan in phases and read only the current phase's skill files. Task: [your task]
 
-In a Claude Project, put that message (without the task) in the project instructions. If you also use an installed `ultra-brain` skill, rebuild it with these two new files.
+For the next phase, open a new chat, attach the ZIP and send:
 
-A website reads about 400 KB of skills, which can use much of a free plan's limit. If Claude lists unread files, let it finish reading in the next message before you approve the plan.
+> Unzip the pack and continue from this PHASE NOTE: [paste note]
+
+If you also use an installed `ultra-brain` skill, rebuild it with the new README, BRAIN and CORE files.

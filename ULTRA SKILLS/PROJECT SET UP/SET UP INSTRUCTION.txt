@@ -2,4 +2,4 @@
  Unzip the attached pack. Read README.md and BRAIN SKILLS.txt first, then CORE SKILLS.txt, then every skill file related to my task, each to the last line, before planning.
  
 //CONFIGURE
- READ ALL THE UPLOADED FILES IN THIS PROJECT AND CONFIG YOURSELF. LEARN FEOM THE UPLOADED SKILLS FILE.
+ READ THE UPLOADED FILES IN THIS PROJECT AND CONFIG YOURSELF. LEARN FEOM THE UPLOADED SKILLS FILE.

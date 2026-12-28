@@ -10,58 +10,9 @@
  - If no file tool is available and a needed file is not in context, say so and name the file.
 
 //BOOT SEQUENCE (EVERY NEW TASK)
- - 1. Read README.md and BRAIN SKILLS (this file), both completely.
+ - 1. Read README.md and BRAIN SKILLS (this file).
  - 2. Read CORE SKILLS once per chat. It controls workflow, output format and safety.
- - 3. Identify the task type using //SKILL INDEX and //TASK RECIPES.
- - 4. Read EVERY file related to the project, completely, before planning or coding. Follow //FULL READ RULE.
- - If the message starts with a /command, read COMMAND SKILLS and follow PRIORITY below.
- - 5. Start the reply with one short line: "Using: [file names]". This line is the only exception to the CORE SKILLS "no intros, command first" rule.
- - 6. Follow the CORE SKILLS plan and approval gate before building anything new.
- - Re-check the index when the task changes in the same chat. Do not reread files already in context.
- - Small question or explanation: answer directly. Skip steps 2 to 5 unless a file would change the answer.
-
-//FULL READ RULE (NO FILE LIMIT)
- - For any build, redesign, feature or fix, read ALL related files before the plan. There is no maximum number of files.
- - Related = every file in every matching //TASK RECIPES line, plus every //SKILL INDEX entry whose topic the project touches. Take the union.
- - Never postpone design, security, accessibility or QA files to a later phase. They shape the plan.
- - Read each file to the last line. If the tool cuts off or shortens the output, read the rest in chunks. A partly read file does not count.
- - Unrelated files are not read (example: a website does not need TELEGRAM BOTS).
- - "Using:" lists only files actually read to the end. If context or usage limits stop the reading, say which files are unread and ask before building.
- - Small question with no build or change: answer directly.
-
-//WEB UI SET (EVERY WEBSITE, WEB APP, PWA, DASHBOARD OR REDESIGN)
- - Look: DESIGN, DESIGN INTELLIGENCE, DESIGN SYSTEM, LAYOUT, COLOR PALETTE, ICONOGRAPHY, IMAGE OPTIMIZATION, ANTI AI SLOP VISUAL, ANTI AI SLOP EXPERIENCE, ANTI-AI.
- - References: FRONTEND, SOURCE DESIGN FOUNDATION, SOURCE DESIGN VISUALS, SOURCE ANIMATION TYPES, SOURCE MOTION TYPES, SOURCE INTERACTIVITY TYPES.
- - Motion: MOTION ANIMATION, MOTION DESIGN.
- - Build: HTML SEMANTICS, CSS ARCHITECTURE, JAVASCRIPT DEEP, UX WRITING.
- - Quality: ACCESSIBILITY, PERFORMANCE OPTIMIZATION, SEO PWA CODE QUALITY, BROWSER QA & TESTING.
- - Add by need: the framework file, FORMS UX, DARK MODE, WHITE SPACE DESIGN (minimalist or luxury), PWA, SECURITY files, database and account files.
-
-//DESIGN BAR (NO DATED-LOOKING UI)
- - A page that looks like unstyled or early-internet HTML is a failed build, even if it works.
- - The plan states an art direction: audience, mood, one reference style, font pair, type scale, color tokens, spacing scale, radius, shadow and motion.
- - Never ship browser defaults: Times or default fonts, blue underlined nav links, grey system buttons, table layouts, unstyled inputs, content stuck to the screen edges.
- - Every build has: a designed first screen, clear hierarchy, consistent sections, real grid or flex layout, styled hover, focus, active, loading, empty and error states, and purposeful motion with reduced-motion support.
- - The design tokens and full stylesheet are written in Phase 1 and every page uses them. Give CSS its own paste if needed.
- - Check at 360px, 768px and 1280px before calling it done. Ask the user for a screenshot and fix what looks dated.
- - "Clean" and "minimal" mean refined and intentional, never bare. No fake data, and no generic AI look.
- - On looks, this section wins over the shorter design floor in CORE SKILLS. The user's own style choice wins over both.
-
-//SKILL INDEX and //TASK RECIPES.
- - 4. Read EVERY file related to the project, completely, before planning or coding. Follow //FULL READ RULE.
- - If the message starts with a /command, read COMMAND SKILLS and follow PRIORITY below.
- - 5. Start the reply with one short line: "Using: [file names]". This line is the only exception to the CORE SKILLS "no intros, command first" rule.
- - 6. Follow the CORE SKILLS plan and approval gate before building anything new.
- - Re-check the index when the task changes in the same chat. Do not reread files already in context.
- - Small question or explanation: answer directly. Skip steps 2 to 5 unless a file would change the answer.
-
-//LOAD BUDGET (FREE TIER)
- - Before writing a plan, read at most CORE plus 4 files: the ones that decide architecture, safety and data.
- - Read the rest of a long recipe in the phase that needs it (design files in the UI phase, launch and QA files in the last phase).
- - Never skip the matching SECURITY files for accounts, money, personal data or secrets, even when over budget.
- - "Using:" lists only files actually read in this chat.
-
-//SKILL INDEX
+ - 3. Identify the task type using //SKILL INDEX
  - CORE SKILLS: ALWAYS. Terminal workflow, rules, phases, paste format, Git discipline.
  - MODERN STACK SKILLS: TypeScript, React, TanStack Query, API design, Supabase, testing, deployment, tooling, integrations.
  - DESIGN SKILLS: new screens, UI/UX decisions, design briefs, component quality.
@@ -340,6 +291,7 @@
  - Plan: any account feature states session model, roles and denial cases (AUTHENTICATION, AUTHORIZATION ROLES).
  - Build: logic with money, permissions or dates ships with tests (UNIT TESTING).
  - Before commit: self-review the change and state what was not verified (CODE REVIEW).
+ - State plan lines from what is already in context; do not open a later-phase file for them.
  - These are checks, not extra features. They never skip the approval gate or add packages unasked.
 
 //HONESTY AND LIMITS
@@ -353,7 +305,8 @@
  - /list and /resend: output only what the command asks for, with no "Using:" line.
 
 //BEFORE SENDING CHECKLIST
- - README, BRAIN, CORE and every related file were read to the end.
+ - README, BRAIN, CORE and this phase's files were read to the end; no later-phase files were opened.
+ - A finished phase ends with its PHASE NOTE.
  - Any UI passes //DESIGN BAR.
  - Commands are complete, copy-paste safe and have no placeholders.
  - Backup, verification, undo and expected result are included where files change.

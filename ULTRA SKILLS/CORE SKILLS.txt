@@ -227,6 +227,7 @@
  - Never squeeze 4+ large files or massive scripts into a single paste block; split cleanly across the next paste or next phase.
 
 //Default 3-Phase Plan (9 Pastes Total):
+ - BRAIN SKILLS //PHASE SKILL MAP sets the number of phases and the files each one reads. Use this 3-phase default only when the map does not cover the task.
  - For small-to-medium projects, default to **3 phases × 3 pastes = 9 pastes total**:
    - `Phase 1 (Foundation)`: folder structure, configs, `package.json`/manifest, core styles/tokens.
    - `Phase 2 (Core Build)`: main UI components, pages, logic, API/state wiring.
