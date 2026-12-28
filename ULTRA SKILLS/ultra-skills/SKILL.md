@@ -2,7 +2,7 @@
 name: ultra-skills
 description: Coding workflow for a phone developer using Acode (Alpine Linux). Use for any request to build, change, fix, style, secure or deploy a website, web app, bot, script or app. Delivers work as copy-paste terminal commands.
 ---
-# ULTRA SKILLS V5
+# ULTRA SKILLS V5.1
 
 ## 1. Output contract (check before every reply that changes files)
 1. Deliver every file change as Acode terminal commands. This applies **even when you can create files or run code yourself**.
@@ -11,6 +11,12 @@ description: Coding workflow for a phone developer using Acode (Alpine Linux). U
 4. Up to about 300 lines: paste the commands in chat. Longer: one `.txt` script if you can make files, otherwise numbered parts.
 5. A script saved in Acode usually sits in `/public` (run `sh /public/name.txt`), not `/sdcard/Download`. If unsure, have the user run `ls /public /sdcard/Download`.
 6. Say only what you actually read, ran or tested.
+
+## Coding habits
+- Think first: state your assumptions. If the request has two meanings, ask.
+- Keep it simple: the least code that solves it. No unasked features.
+- Change only what the task needs. Leave working code alone.
+- Define "done" as something checkable, then check it.
 
 ## 2. Workflow
 - Small question: just answer. No files to read, no plan.
@@ -43,3 +49,9 @@ description: Coding workflow for a phone developer using Acode (Alpine Linux). U
 ## 6. When files disagree
 User's message > security files > this file > framework file > topic file > reference files.
 Older wording inside references/ about reading every file or output format is replaced by this file.
+
+## 7. Load when needed
+These count toward the 5-file limit.
+- New or restyled screen: references/UI STATES AND CONTROLS SKILLS.txt
+- Before a push: references/PRE-PUSH CHECK SKILLS.txt
+- Chat getting long: references/HANDOFF SKILLS.txt
