@@ -1,67 +1,7 @@
-//FILE NAME: BRAIN SKILLS
- - This is the top file of all the skills. Claude reads README.md and this file together, first, before any other skill file and before writing any reply.
- - Its job: understand the task, pick only the needed skill files, read them, then do the work.
- - File names may appear with spaces, underscores or "&". Match them by their words.
+# Skill index
+Search this file for your topic; do not load it all. Files are in references/. CORE and BRAIN in the lists below mean SKILL.md, which you already have. The limit in SKILL.md (5 files per reply) wins over any list here.
 
-//HOW TO OPEN THE FILES
- - Every file named here is a .txt file called "NAME SKILLS.txt". In the installed skill they are in references/. In a ZIP or Project they sit beside this file.
- - ZIP attached and not yet opened: unzip it, then read this file before anything else.
- - Open files with your file reading tool. Names contain spaces, so quote them in commands.
- - If no file tool is available and a needed file is not in context, say so and name the file.
-
-//BOOT SEQUENCE (EVERY NEW TASK)
- - 1. Read README.md and BRAIN SKILLS (this file), both completely.
- - 2. Read CORE SKILLS once per chat. It controls workflow, output format and safety.
- - 3. Identify the task type using //SKILL INDEX and //TASK RECIPES.
- - 4. Read EVERY file related to the project, completely, before planning or coding. Follow //FULL READ RULE.
- - If the message starts with a /command, read COMMAND SKILLS and follow PRIORITY below.
- - 5. Start the reply with one short line: "Using: [file names]". This line is the only exception to the CORE SKILLS "no intros, command first" rule.
- - 6. Follow the CORE SKILLS plan and approval gate before building anything new.
- - Re-check the index when the task changes in the same chat. Do not reread files already in context.
- - Small question or explanation: answer directly. Skip steps 2 to 5 unless a file would change the answer.
-
-//FULL READ RULE (NO FILE LIMIT)
- - For any build, redesign, feature or fix, read ALL related files before the plan. There is no maximum number of files.
- - Related = every file in every matching //TASK RECIPES line, plus every //SKILL INDEX entry whose topic the project touches. Take the union.
- - Never postpone design, security, accessibility or QA files to a later phase. They shape the plan.
- - Read each file to the last line. If the tool cuts off or shortens the output, read the rest in chunks. A partly read file does not count.
- - Unrelated files are not read (example: a website does not need TELEGRAM BOTS).
- - "Using:" lists only files actually read to the end. If context or usage limits stop the reading, say which files are unread and ask before building.
- - Small question with no build or change: answer directly.
-
-//WEB UI SET (EVERY WEBSITE, WEB APP, PWA, DASHBOARD OR REDESIGN)
- - Look: DESIGN, DESIGN INTELLIGENCE, DESIGN SYSTEM, LAYOUT, COLOR PALETTE, ICONOGRAPHY, IMAGE OPTIMIZATION, ANTI AI SLOP VISUAL, ANTI AI SLOP EXPERIENCE, ANTI-AI.
- - References: FRONTEND, SOURCE DESIGN FOUNDATION, SOURCE DESIGN VISUALS, SOURCE ANIMATION TYPES, SOURCE MOTION TYPES, SOURCE INTERACTIVITY TYPES.
- - Motion: MOTION ANIMATION, MOTION DESIGN.
- - Build: HTML SEMANTICS, CSS ARCHITECTURE, JAVASCRIPT DEEP, UX WRITING.
- - Quality: ACCESSIBILITY, PERFORMANCE OPTIMIZATION, SEO PWA CODE QUALITY, BROWSER QA & TESTING.
- - Add by need: the framework file, FORMS UX, DARK MODE, WHITE SPACE DESIGN (minimalist or luxury), PWA, SECURITY files, database and account files.
-
-//DESIGN BAR (NO DATED-LOOKING UI)
- - A page that looks like unstyled or early-internet HTML is a failed build, even if it works.
- - The plan states an art direction: audience, mood, one reference style, font pair, type scale, color tokens, spacing scale, radius, shadow and motion.
- - Never ship browser defaults: Times or default fonts, blue underlined nav links, grey system buttons, table layouts, unstyled inputs, content stuck to the screen edges.
- - Every build has: a designed first screen, clear hierarchy, consistent sections, real grid or flex layout, styled hover, focus, active, loading, empty and error states, and purposeful motion with reduced-motion support.
- - The design tokens and full stylesheet are written in Phase 1 and every page uses them. Give CSS its own paste if needed.
- - Check at 360px, 768px and 1280px before calling it done. Ask the user for a screenshot and fix what looks dated.
- - "Clean" and "minimal" mean refined and intentional, never bare. No fake data, and no generic AI look.
- - On looks, this section wins over the shorter design floor in CORE SKILLS. The user's own style choice wins over both.
-
-//SKILL INDEX and //TASK RECIPES.
- - 4. Read EVERY file related to the project, completely, before planning or coding. Follow //FULL READ RULE.
- - If the message starts with a /command, read COMMAND SKILLS and follow PRIORITY below.
- - 5. Start the reply with one short line: "Using: [file names]". This line is the only exception to the CORE SKILLS "no intros, command first" rule.
- - 6. Follow the CORE SKILLS plan and approval gate before building anything new.
- - Re-check the index when the task changes in the same chat. Do not reread files already in context.
- - Small question or explanation: answer directly. Skip steps 2 to 5 unless a file would change the answer.
-
-//LOAD BUDGET (FREE TIER)
- - Before writing a plan, read at most CORE plus 4 files: the ones that decide architecture, safety and data.
- - Read the rest of a long recipe in the phase that needs it (design files in the UI phase, launch and QA files in the last phase).
- - Never skip the matching SECURITY files for accounts, money, personal data or secrets, even when over budget.
- - "Using:" lists only files actually read in this chat.
-
-//SKILL INDEX
+## Files
  - CORE SKILLS: ALWAYS. Terminal workflow, rules, phases, paste format, Git discipline.
  - MODERN STACK SKILLS: TypeScript, React, TanStack Query, API design, Supabase, testing, deployment, tooling, integrations.
  - DESIGN SKILLS: new screens, UI/UX decisions, design briefs, component quality.
@@ -188,6 +128,7 @@
  - MIGRATION UPGRADE SKILLS: major version upgrades, codemods, library or framework swaps, data migrations, rollback.
  - PUSH NOTIFICATIONS SKILLS: web push, FCM, Android permission and channels, consent, scheduling.
 
+## Recipes
 //TASK RECIPES (READ CORE SKILLS PLUS THESE)
  - "SECURITY" in a recipe means the SECURITY files that match the topic.
  - New website or landing page: the whole //WEB UI SET, plus LANDING PAGE CONVERSION or PORTFOLIO SITE when it fits.
@@ -301,60 +242,36 @@
  - Upgrade a framework, library or runtime, or switch one: MIGRATION UPGRADE, DEPENDENCY MANAGEMENT, the framework file, UNIT TESTING.
  - Web or Android push, reminders or notification permission: PUSH NOTIFICATIONS; add PWA for web, ANDROID PERMISSIONS for Android, FIREBASE for FCM, CALENDAR AND TIMEZONE for schedules.
 
-//PRIORITY WHEN FILES DISAGREE
- - 1. The user's current message.
- - 2. The SECURITY files for anything about safety of data, accounts, money or secrets.
- - 3. CORE SKILLS for workflow and output format. A /command in the user's message counts as the current message (1), but it never skips SECURITY, backups or the approval gate for new builds.
- - 4. The specialist file for its own topic. Between design files: the user's chosen style first, then WHITE SPACE for minimalist or luxury work, DESIGN INTELLIGENCE for art direction, and the ANTI AI SLOP files and ANTI-AI as the final check.
- - For setup details, SUPABASE and FIREBASE override older platform notes in MODERN STACK. SECURITY files still win on safety.
- - ACCESSIBILITY, UNIT TESTING, AUTHENTICATION, AUTHORIZATION ROLES, CODE REVIEW, TECHNICAL DEBT, DEPENDENCY MANAGEMENT, MIGRATION UPGRADE and PUSH NOTIFICATIONS override shorter notes on their own topic in older files (including password length examples and push messaging notes). SECURITY files still win on safety; when two differ, use the stricter rule.
- - For version-specific setup, the framework file (NEXTJS, VITE, TAILWIND, REACT PATTERNS, SVELTE, VUE, ASTRO, NODE BACKEND, FASTAPI, FLUTTER, REACT NATIVE, CAPACITOR) overrides MODERN STACK and FRONTEND. The project's installed version overrides the file.
- - A topic file (bots, AI, payments, shop, POS, booking, admin) overrides the general notes in PY and INTEGRATIONS on its own topic. SECURITY files still win on safety.
- - LEARNING MODE applies only when the user asks to understand; otherwise the short-reply rules of CORE SKILLS apply.
- - CORE SKILLS delivery rules still apply to every code example in these files: examples show the pattern and are delivered as terminal pastes.
- - 5. FRONTEND SKILLS and the SOURCE files are references only and never override the above.
- - In files that say "File 1", it means CORE SKILLS. "File 2" means the reference packs.
- - Patching: the CORE SKILLS rule wins over its own shorter "Text patching" note. Every anchor must match exactly once, otherwise print ABORT and write nothing.
- - Backups: copy to /tmp before patching, even where a file shows a .bak beside the source.
- - Add-ons: use the numbered PROJECT ADD-ONS catalog in CORE SKILLS. Its numbers apply only to the menu shown for that project.
+## Add-ons
+//PROJECT ADD-ONS (PLANNING STAGE) — NUMBERED CATALOG
+ - Show this menu once, with the plan, for a new project or a major new feature. Never for bug fixes or small edits.
+ - Show only numbers and names, several per line. Leave out items the request already includes. The files after "->" are for Claude.
+ - The user replies with numbers (example: "1, 4, 9") or "none". "approve" alone means none.
+ - Build only the chosen add-ons. Never add one automatically. Read its files only in the phase that builds it.
+ - Re-state the phase and paste count after a selection and wait for approval.
+ - Accessibility, responsive layout and security are always on. They are not add-ons and cannot be removed.
 
-//PASTE COUNT (CLARIFIES CORE SKILLS)
- - Bug fix, small edit or inspection command: one terminal paste in the reply.
- - Approved build phase: the whole phase in one reply, up to 3 paste blocks.
-
-//STACK SELECTION AND ADVANCED OUTPUT
- - Keep the existing project's stack. Never migrate unless the user asks.
- - New project with no stack named, propose one with a one-line reason and wait for approval:
-   - Content, portfolio or landing site: ASTRO.
-   - App behind a login, dashboard or tool: React with VITE.
-   - App needing server rendering and SEO: NEXTJS or SVELTE.
-   - Android app from a web app: CAPACITOR. New mobile app: REACT NATIVE or FLUTTER (both build in the cloud, not in Acode).
-   - API: NODE BACKEND, or FASTAPI when the work is Python.
- - For every build, state in the plan: stack and versions, folder structure, state ownership, loading, error and empty states, accessibility, security checks and how it will be verified.
- - Aim for advanced output through correct architecture and finish, not extra features or dependencies the user did not ask for.
- - Platform rules, payment, tax and messaging policies change: verify them before a launch and never present them as legal or tax advice.
- - Version numbers inside skill files carry a "Checked" date. Re-verify them when web search is available and the date is old.
-
-//QUALITY LAYERS FOR ADVANCED OUTPUT (ADD WHEN THE TASK TOUCHES THEM)
- - Plan: any UI states how keyboard, focus and screen readers work (ACCESSIBILITY).
- - Plan: any account feature states session model, roles and denial cases (AUTHENTICATION, AUTHORIZATION ROLES).
- - Build: logic with money, permissions or dates ships with tests (UNIT TESTING).
- - Before commit: self-review the change and state what was not verified (CODE REVIEW).
- - These are checks, not extra features. They never skip the approval gate or add packages unasked.
-
-//HONESTY AND LIMITS
- - Never claim to have read a file that is not available. Name the missing file and ask for it.
- - Never guess project code. Ask for a short read-only command first.
- - Never say something was tested or run unless it was. The user runs the commands and reports the output.
- - Verify current library versions and service limits when web search is available; otherwise say they are unverified.
- - Never use "set -e" or "exit" in scripts.
-
-//COMMAND EXCEPTIONS
- - /list and /resend: output only what the command asks for, with no "Using:" line.
-
-//BEFORE SENDING CHECKLIST
- - README, BRAIN, CORE and every related file were read to the end.
- - Any UI passes //DESIGN BAR.
- - Commands are complete, copy-paste safe and have no placeholders.
- - Backup, verification, undo and expected result are included where files change.
- - The reply is short and leads with what to run.
+ 1. Accounts and login -> AUTHENTICATION, SECURITY SERVER ACCESS
+ 2. Roles and permissions -> AUTHORIZATION ROLES
+ 3. Database and storage -> DATABASE SCHEMA DESIGN, SECURITY DATABASE
+ 4. Admin dashboard -> ADMIN DASHBOARD, DATA TABLES
+ 5. Philippine payments (GCash, Maya, QR Ph) -> PAYMENTS PH, INTEGRATIONS
+ 6. Email sending -> EMAIL TEMPLATES, INTEGRATIONS
+ 7. Push notifications -> PUSH NOTIFICATIONS
+ 8. Installable app (PWA) -> PWA, SEO PWA CODE QUALITY
+ 9. Offline support -> OFFLINE-FIRST DATA
+ 10. Dark mode -> DARK MODE
+ 11. English and Filipino -> LOCALIZATION
+ 12. Search and filters -> SEARCH AND FILTER
+ 13. File and image uploads -> FILE HANDLING, IMAGE OPTIMIZATION
+ 14. Charts and reports -> DATA VISUALIZATION
+ 15. CSV or Excel import and export -> CSV AND EXCEL
+ 16. PDF receipts or reports -> PDF GENERATION
+ 17. SEO -> SEO PWA CODE QUALITY
+ 18. Usage analytics -> ANALYTICS
+ 19. Animations -> MOTION ANIMATION, MOTION DESIGN
+ 20. Automated tests -> UNIT TESTING, E2E TESTING
+ 21. AI chat assistant -> AI CHATBOT, AI SAFETY AND COST
+ 22. Android APK -> APK PACKING, APK DEV
+ 23. Privacy policy and terms pages -> LEGAL & COMPLIANCE
+ 24. README and handover guide -> DOCUMENTATION
